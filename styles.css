@@ -1,0 +1,59 @@
+.rt-root { padding: 0 !important; overflow: hidden; }
+.rt-wrap { display: flex; height: 100%; }
+.rt-tree { flex: 1; position: relative; overflow: hidden; background-color: var(--background-primary);
+  background-image: radial-gradient(var(--background-modifier-border) 1.2px, transparent 1.2px); background-size: 40px 40px; }
+.rt-svg { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+.rt-svg.rt-grabbing { cursor: grabbing; }
+.rt-head { position: absolute; top: 0; left: 0; right: 60px; padding: 10px 16px; display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; pointer-events: none; z-index: 2; }
+.rt-head h3 { margin: 0; background: var(--background-primary); padding: 0 6px; border-radius: 6px; }
+.rt-key { display: flex; gap: 12px; flex-wrap: wrap; font-size: var(--font-ui-smaller); color: var(--text-muted); background: var(--background-primary); padding: 2px 8px; border-radius: 6px; }
+.rt-key > span { display: flex; align-items: center; gap: 5px; }
+.rt-sw { width: 12px; height: 12px; border-radius: 50%; border: 2px solid; display: inline-block; }
+.rt-empty { position: absolute; top: 70px; left: 24px; z-index: 2; }
+.rt-zoom { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 4px; z-index: 2; }
+.rt-zoom button { width: 32px; height: 32px; padding: 0; font-size: 18px; }
+.rt-line { fill: none; stroke: #B9B7B0; stroke-width: 3; pointer-events: none; transition: stroke .15s; }
+.rt-line.rt-trunk { stroke: #0F6E56; stroke-width: 6; }
+.rt-line.rt-faded { opacity: .45; }
+.rt-line.rt-hot { stroke: #534AB7 !important; }
+.rt-hit { stroke: transparent; stroke-width: 22; fill: none; cursor: help; vector-effect: non-scaling-stroke; }
+.rt-dot { cursor: pointer; }
+.rt-dot text { font-size: 13px; fill: var(--text-normal); paint-order: stroke; stroke: var(--background-primary); stroke-width: 5px; stroke-linejoin: round; pointer-events: none; }
+.rt-ring { opacity: 0; }
+.rt-dot.rt-sel .rt-ring { opacity: 1; }
+.rt-side { width: 440px; max-width: 45%; border-left: 1px solid var(--background-modifier-border); overflow: auto; padding: 14px 18px; background: var(--background-primary); display: flex; flex-direction: column; }
+.rt-side-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 8px; }
+.rt-actions { display: flex; gap: 6px; }
+.rt-edit { flex: 1; min-height: 300px; width: 100%; resize: none; font-family: var(--font-monospace); font-size: 13px; line-height: 1.5; padding: 10px; }
+.rt-small { font-size: var(--font-ui-smaller); margin-top: 6px; }
+.rt-tip { position: fixed; z-index: var(--layer-popover, 40); max-width: 380px; background: var(--background-primary); color: var(--text-normal); border: 2px solid #534AB7; border-radius: 10px; padding: 8px 12px; font-size: var(--font-ui-small); box-shadow: var(--shadow-s); display: none; }
+.rt-tip-title { font-weight: 600; margin: 4px 0; }
+.rt-tip-body ul { margin: 4px 0; padding-left: 18px; }
+.rt-tip-body p { margin: 2px 0; }
+.rt-badge, .rt-pill { display: inline-block; font-weight: 700; font-size: 11px; padding: 2px 10px; border-radius: 99px; }
+.rt-known { background: #ACC8BC; color: #1E1E1C; }
+.rt-new { background: #534AB7; color: #fff; }
+.rt-pill { color: #fff; }
+.rt-note img { max-width: 100%; }
+.rt-hint { color: var(--text-muted); }
+
+/* status colours (the same as the explainer animation) */
+.rt-body { stroke-width: 3; fill: #FFFFFF; stroke: #1E1E1C; }
+.rt-st-goal .rt-body, .rt-st-chosen .rt-body { fill: #0F6E56; stroke: #0F6E56; }
+.rt-st-validated .rt-body { fill: #ACC8BC; stroke: #0F6E56; }
+.rt-st-running .rt-body { fill: #534AB7; stroke: #534AB7; }
+.rt-st-pruned .rt-body { fill: #B9B7B0; stroke: #B9B7B0; }
+.rt-dot.rt-st-pruned { opacity: .5; }
+.rt-ring { fill: none; stroke: #534AB7; stroke-width: 3; }
+.rt-x { stroke: #1E1E1C; stroke-width: 4; stroke-linecap: round; }
+.rt-sw { background: #FFFFFF; border-color: #1E1E1C; }
+.rt-sw.rt-st-chosen { background: #0F6E56; border-color: #0F6E56; }
+.rt-sw.rt-st-validated { background: #ACC8BC; border-color: #0F6E56; }
+.rt-sw.rt-st-running { background: #534AB7; border-color: #534AB7; }
+.rt-sw.rt-st-pruned { background: #B9B7B0; border-color: #B9B7B0; opacity: .5; }
+.rt-pill { background: #1E1E1C; }
+.rt-pill-goal, .rt-pill-chosen { background: #0F6E56; }
+.rt-pill-validated { background: #ACC8BC; color: #1E1E1C; }
+.rt-pill-running { background: #534AB7; }
+.rt-pill-pruned { background: #8A8984; }
+.rt-tip.rt-show { display: block; }

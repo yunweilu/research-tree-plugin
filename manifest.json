@@ -1,0 +1,10 @@
+{
+  "id": "research-tree",
+  "name": "Research Tree",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.4",
+  "description": "Shows a folder of notes as a research tree you can pan and zoom: hover a line for its references, click a dot to read or edit its note.",
+  "author": "Yunwei Lu",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/yunweilu"
+}
