@@ -1,4 +1,4 @@
-.rt-root { padding: 0 !important; overflow: hidden; }
+.workspace-leaf-content[data-type="research-tree-view"] .view-content.rt-root { padding: 0; overflow: hidden; }
 .rt-wrap { display: flex; height: 100%; }
 .rt-tree { flex: 1; position: relative; overflow: hidden; background-color: var(--background-primary);
   background-image: radial-gradient(var(--background-modifier-border) 1.2px, transparent 1.2px); background-size: 40px 40px; }
@@ -15,7 +15,7 @@
 .rt-line { fill: none; stroke: #B9B7B0; stroke-width: 3; pointer-events: none; transition: stroke .15s; }
 .rt-line.rt-trunk { stroke: #0F6E56; stroke-width: 6; }
 .rt-line.rt-faded { opacity: .45; }
-.rt-line.rt-hot { stroke: #534AB7 !important; }
+.rt-svg .rt-line.rt-hot { stroke: #534AB7; }
 .rt-hit { stroke: transparent; stroke-width: 22; fill: none; cursor: help; vector-effect: non-scaling-stroke; }
 .rt-dot { cursor: pointer; }
 .rt-dot text { font-size: 13px; fill: var(--text-normal); paint-order: stroke; stroke: var(--background-primary); stroke-width: 5px; stroke-linejoin: round; pointer-events: none; }
