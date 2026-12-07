@@ -1,0 +1,14 @@
+{
+  "name": "research-tree",
+  "owner": { "name": "Yunwei Lu", "url": "https://github.com/yunweilu" },
+  "metadata": { "description": "Research Tree for Obsidian, with a Claude Code skill that sets it up and writes the notes." },
+  "plugins": [
+    {
+      "name": "research-tree",
+      "source": "./",
+      "description": "Set up and use Research Tree in Obsidian: install Obsidian and the plugin, make a first tree, write and grow step notes.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

@@ -5,6 +5,21 @@ an idea, a test, a result. Its top block says how far it got and which step it g
 tree, shows each step's references when you hover the line leading to it, and lets you read and edit every step
 in place.
 
+## Install
+
+**In Obsidian:** Settings → Community plugins → Browse, search for **Research Tree**, Install, Enable.
+
+**With Claude Code:** the `research-tree` skill in this repo walks you through installing Obsidian and the plugin,
+makes an example tree, and writes and grows your step notes for you. In Claude Code:
+
+```
+/plugin install research-tree --marketplace yunweilu/research-tree-plugin
+```
+
+(older Claude Code: `/plugin marketplace add yunweilu/research-tree-plugin`, then
+`/plugin install research-tree@research-tree`). Then ask, e.g. "set up Research Tree in Obsidian for me", "make a
+research tree for this plan", "add a step under Strong-drive correction", "mark Floquet numerics as validated".
+
 ## Use
 
 - Right-click a folder → **Open as research tree** (or click the branch icon in the left ribbon while a note in

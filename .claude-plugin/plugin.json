@@ -1,0 +1,10 @@
+{
+  "name": "research-tree",
+  "version": "1.0.0",
+  "description": "Set up and use Research Tree, an Obsidian plugin that draws a folder of notes as a research tree: installs Obsidian and the plugin, makes a first tree, and writes and grows the step notes.",
+  "author": { "name": "Yunwei Lu", "url": "https://github.com/yunweilu" },
+  "homepage": "https://github.com/yunweilu/research-tree-plugin",
+  "repository": "https://github.com/yunweilu/research-tree-plugin",
+  "license": "MIT",
+  "keywords": ["obsidian", "research", "notes", "tree", "planning"]
+}
